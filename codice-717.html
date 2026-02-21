@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codice 717 - Significato e Spiritualità</title>
+    <meta name="description" content="Scopri il significato del codice 717 e la sua importanza spirituale. Analisi dettagliata dei numeri e della loro simbologia.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFFFF;
+            color: #1A1A1A;
+            line-height: 1.6;
+        }
+
+        .language-switcher {
+            position: fixed;
+            top: 1rem;
+            right: 1rem;
+            z-index: 1000;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .lang-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #0F3B7A;
+            background-color: #FFFFFF;
+            color: #0F3B7A;
+            cursor: pointer;
+            border-radius: 0.25rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background-color: #0F3B7A;
+            color: #FFFFFF;
+        }
+
+        .lang-btn:hover {
+            background-color: #0F3B7A;
+            color: #FFFFFF;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-size: 1.875rem;
+            line-height: 1.3;
+        }
+
+        p {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            color: #4B5563;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 56rem;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .divider {
+            height: 4px;
+            width: 6rem;
+            background-color: #D97706;
+            margin: 3rem 0;
+        }
+
+        section {
+            padding: 5rem 1rem;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background-color: #F3F4F6;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            border: 1px solid #E5E7EB;
+        }
+
+        .card-primary {
+            background-color: rgba(15, 59, 122, 0.05);
+            border-color: rgba(15, 59, 122, 0.2);
+        }
+
+        .card-accent {
+            background-color: rgba(217, 119, 6, 0.1);
+            border-color: rgba(217, 119, 6, 0.2);
+        }
+
+        .stat-box {
+            margin: 1rem 0;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: #6B7280;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-size: 1.875rem;
+            font-weight: 600;
+            color: #0F3B7A;
+        }
+
+        strong {
+            font-weight: 600;
+            color: #1A1A1A;
+        }
+
+        .highlight {
+            color: #D97706;
+            font-weight: 600;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 1rem;
+            color: #4B5563;
+            font-size: 1.125rem;
+        }
+
+        .cta-section {
+            background-color: #F3F4F6;
+            text-align: center;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background-color: #0F3B7A;
+            color: #FFFFFF;
+            padding: 1.5rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #0a2a5a;
+        }
+
+        footer {
+            background-color: #FFFFFF;
+            border-top: 1px solid #E5E7EB;
+            padding: 3rem 1rem;
+            text-align: center;
+            color: #6B7280;
+            font-size: 0.875rem;
+        }
+
+        footer a {
+            color: #0F3B7A;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 1.875rem;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .hero-image {
+                height: 250px;
+            }
+
+            section {
+                padding: 3rem 1rem;
+            }
+
+            .language-switcher {
+                top: 0.5rem;
+                right: 0.5rem;
+            }
+
+            .lang-btn {
+                padding: 0.4rem 0.8rem;
+                font-size: 0.875rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" onclick="switchLanguage('it')">Italiano</button>
+        <button class="lang-btn" onclick="switchLanguage('de')">Deutsch</button>
+    </div>
+
+    <!-- ITALIAN VERSION -->
+    <div id="italian-content">
+        <!-- Hero Section -->
+        <section style="padding: 0; border-bottom: 1px solid #E5E7EB;">
+            <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=1920&h=1024&fit=crop" alt="Codice 717" class="hero-image">
+        </section>
+
+        <!-- Title Section -->
+        <section>
+            <div class="container">
+                <h1>Codice 717</h1>
+                <p>Il codice 717 è un numero di grande significato spirituale e numerologico. Scopri il suo significato profondo e come può influenzare la tua vita.</p>
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Significato Numerologico -->
+        <section>
+            <div class="container">
+                <h2>Significato Numerologico</h2>
+                <div class="grid-2">
+                    <div>
+                        <h3>Il Numero 7</h3>
+                        <p>Il numero 7 è considerato uno dei numeri più spirituali e mistici. Rappresenta la saggezza, la ricerca interiore e la connessione con il divino.</p>
+                        <p><strong>Caratteristiche:</strong> Introspettivo, analitico, spirituale, mistico.</p>
+                    </div>
+                    <div class="card card-primary">
+                        <h4 style="margin-top: 0;">Significati Associati</h4>
+                        <ul style="margin-left: 1rem;">
+                            <li>Completezza spirituale</li>
+                            <li>Cicli di rinascita</li>
+                            <li>Illuminazione interiore</li>
+                            <li>Verità e saggezza</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <h3>Il Numero 1</h3>
+                    <p>Il numero 1 rappresenta l'inizio, l'unicità e il potere creativo. È il numero dell'indipendenza e della leadership.</p>
+                    <p><strong>Caratteristiche:</strong> Innovativo, determinato, ambizioso, indipendente.</p>
+                </div>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Combinazione 717 -->
+        <section>
+            <div class="container">
+                <h2>Il Significato di 717</h2>
+                <p>La combinazione 717 unisce l'energia spirituale del 7 con la forza creatrice dell'1. Questo numero suggerisce un risveglio spirituale accompagnato da una nuova fase della vita.</p>
+
+                <div class="card card-primary">
+                    <h3 style="margin-top: 0;">Interpretazione Completa</h3>
+                    <ul style="margin-left: 1rem;">
+                        <li><strong>Trasformazione spirituale:</strong> Un momento di crescita e evoluzione personale.</li>
+                        <li><strong>Nuovi inizi:</strong> L'opportunità di iniziare un nuovo capitolo della tua vita.</li>
+                        <li><strong>Consapevolezza elevata:</strong> Una chiamata a sviluppare una maggiore consapevolezza spirituale.</li>
+                        <li><strong>Allineamento cosmico:</strong> Un segno che sei sulla giusta strada.</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Messaggi Angelici -->
+        <section>
+            <div class="container">
+                <h2>Messaggi Angelici</h2>
+                <p>Secondo la numerologia angelica, il 717 è un messaggio dei tuoi angeli custodi. Essi ti comunicano che:</p>
+
+                <ul>
+                    <li>Stai progredendo nel tuo percorso spirituale</li>
+                    <li>I tuoi sforzi stanno portando frutti positivi</li>
+                    <li>Mantieni la fede e la fiducia nel processo</li>
+                    <li>Nuove opportunità stanno per manifestarsi</li>
+                    <li>Sei protetto e guidato dall'universo</li>
+                </ul>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Come Utilizzare -->
+        <section>
+            <div class="container">
+                <h2>Come Utilizzare Questa Conoscenza</h2>
+                <p>Se continui a vedere il numero 717, considera questi suggerimenti:</p>
+
+                <ul>
+                    <li><strong>Meditazione:</strong> Dedica tempo alla meditazione per connetterti con il significato più profondo.</li>
+                    <li><strong>Consapevolezza:</strong> Sii consapevole dei tuoi pensieri e delle tue azioni.</li>
+                    <li><strong>Crescita personale:</strong> Investiti in attività che promuovono la tua evoluzione spirituale.</li>
+                    <li><strong>Fiducia:</strong> Fidati del processo e dei tuoi istinti.</li>
+                    <li><strong>Gratitudine:</strong> Ringrazia l'universo per le guida che ricevi.</li>
+                </ul>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Approfondisci il Significato</h2>
+                <p>Guarda un video dettagliato sul significato del codice 717 e scopri come può trasformare la tua vita.</p>
+                <a href="https://www.youtube.com/watch?v=49HRiI0TkkM" target="_blank" class="button">
+                    Guarda il Video
+                    <span>→</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 Codice 717. Informazioni sulla numerologia e spiritualità.</p>
+            <p style="margin-top: 1rem;">Questo sito è fornito a scopo informativo e educativo.</p>
+        </footer>
+    </div>
+
+    <!-- GERMAN VERSION -->
+    <div id="german-content" class="hidden">
+        <!-- Hero Section -->
+        <section style="padding: 0; border-bottom: 1px solid #E5E7EB;">
+            <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=1920&h=1024&fit=crop" alt="Code 717" class="hero-image">
+        </section>
+
+        <!-- Title Section -->
+        <section>
+            <div class="container">
+                <h1>Code 717</h1>
+                <p>Der Code 717 ist eine Zahl von großer spiritueller und numerologischer Bedeutung. Entdecken Sie seine tiefe Bedeutung und wie er Ihr Leben beeinflussen kann.</p>
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Numerologische Bedeutung -->
+        <section>
+            <div class="container">
+                <h2>Numerologische Bedeutung</h2>
+                <div class="grid-2">
+                    <div>
+                        <h3>Die Zahl 7</h3>
+                        <p>Die Zahl 7 gilt als eine der spirituellsten und mystischsten Zahlen. Sie repräsentiert Weisheit, innere Suche und Verbindung mit dem Göttlichen.</p>
+                        <p><strong>Charakteristiken:</strong> Introspektiv, analytisch, spirituell, mystisch.</p>
+                    </div>
+                    <div class="card card-primary">
+                        <h4 style="margin-top: 0;">Zugehörige Bedeutungen</h4>
+                        <ul style="margin-left: 1rem;">
+                            <li>Spirituelle Vollständigkeit</li>
+                            <li>Zyklen der Wiedergeburt</li>
+                            <li>Innere Erleuchtung</li>
+                            <li>Wahrheit und Weisheit</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <h3>Die Zahl 1</h3>
+                    <p>Die Zahl 1 repräsentiert den Anfang, die Einzigartigkeit und die kreative Kraft. Sie ist die Zahl der Unabhängigkeit und Führung.</p>
+                    <p><strong>Charakteristiken:</strong> Innovativ, entschlossen, ehrgeizig, unabhängig.</p>
+                </div>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Kombination 717 -->
+        <section>
+            <div class="container">
+                <h2>Die Bedeutung von 717</h2>
+                <p>Die Kombination 717 vereint die spirituelle Energie der 7 mit der kreativen Kraft der 1. Diese Zahl deutet auf ein spirituelles Erwachen hin, das von einer neuen Lebensphase begleitet wird.</p>
+
+                <div class="card card-primary">
+                    <h3 style="margin-top: 0;">Vollständige Interpretation</h3>
+                    <ul style="margin-left: 1rem;">
+                        <li><strong>Spirituelle Transformation:</strong> Ein Moment des persönlichen Wachstums und der Entwicklung.</li>
+                        <li><strong>Neue Anfänge:</strong> Die Gelegenheit, ein neues Kapitel Ihres Lebens zu beginnen.</li>
+                        <li><strong>Erhöhtes Bewusstsein:</strong> Ein Ruf zur Entwicklung eines höheren spirituellen Bewusstseins.</li>
+                        <li><strong>Kosmische Ausrichtung:</strong> Ein Zeichen, dass Sie auf dem richtigen Weg sind.</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Engelsbotschaften -->
+        <section>
+            <div class="container">
+                <h2>Engelsbotschaften</h2>
+                <p>Nach der Engelsnumerologie ist 717 eine Botschaft Ihrer Schutzengel. Sie teilen Ihnen mit, dass:</p>
+
+                <ul>
+                    <li>Sie machen Fortschritte auf Ihrem spirituellen Weg</li>
+                    <li>Ihre Bemühungen tragen positive Früchte</li>
+                    <li>Behalten Sie Glauben und Vertrauen in den Prozess</li>
+                    <li>Neue Möglichkeiten werden sich bald manifestieren</li>
+                    <li>Sie sind geschützt und vom Universum geleitet</li>
+                </ul>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- Wie zu verwenden -->
+        <section>
+            <div class="container">
+                <h2>Wie Sie Dieses Wissen Nutzen</h2>
+                <p>Wenn Sie die Zahl 717 weiterhin sehen, beachten Sie diese Vorschläge:</p>
+
+                <ul>
+                    <li><strong>Meditation:</strong> Widmen Sie Zeit der Meditation, um sich mit der tieferen Bedeutung zu verbinden.</li>
+                    <li><strong>Bewusstsein:</strong> Seien Sie sich Ihrer Gedanken und Handlungen bewusst.</li>
+                    <li><strong>Persönliche Entwicklung:</strong> Investieren Sie in Aktivitäten, die Ihre spirituelle Entwicklung fördern.</li>
+                    <li><strong>Vertrauen:</strong> Vertrauen Sie dem Prozess und Ihren Instinkten.</li>
+                    <li><strong>Dankbarkeit:</strong> Danken Sie dem Universum für die Führung, die Sie erhalten.</li>
+                </ul>
+
+                <div class="divider"></div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Vertiefen Sie die Bedeutung</h2>
+                <p>Schauen Sie sich ein detailliertes Video über die Bedeutung des Codes 717 an und entdecken Sie, wie er Ihr Leben verändern kann.</p>
+                <a href="https://www.youtube.com/watch?v=49HRiI0TkkM" target="_blank" class="button">
+                    Video Ansehen
+                    <span>→</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 Code 717. Informationen zu Numerologie und Spiritualität.</p>
+            <p style="margin-top: 1rem;">Diese Website wird zu Informations- und Bildungszwecken bereitgestellt.</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            const italianContent = document.getElementById('italian-content');
+            const germanContent = document.getElementById('german-content');
+            const italianBtn = document.querySelectorAll('.lang-btn')[0];
+            const germanBtn = document.querySelectorAll('.lang-btn')[1];
+
+            if (lang === 'it') {
+                italianContent.classList.remove('hidden');
+                germanContent.classList.add('hidden');
+                italianBtn.classList.add('active');
+                germanBtn.classList.remove('active');
+                document.documentElement.lang = 'it';
+            } else if (lang === 'de') {
+                italianContent.classList.add('hidden');
+                germanContent.classList.remove('hidden');
+                italianBtn.classList.remove('active');
+                germanBtn.classList.add('active');
+                document.documentElement.lang = 'de';
+            }
+        }
+    </script>
+</body>
+</html>
